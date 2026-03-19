@@ -1,0 +1,11 @@
+{
+  "name": "shrimpy-page",
+  "version": "1.0.0",
+  "description": "Personal page for Shrimpy — your AI lobster assistant",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": [],
+  "license": "MIT"
+}
